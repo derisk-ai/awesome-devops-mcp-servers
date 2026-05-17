@@ -78,7 +78,8 @@ DevOps security MCP servers.
 Other useful DevOps MCP servers.
 
 - [ansible-mcp-server](https://github.com/ansible-community/mcp-plugin) 🐍 🏠 - Ansible configuration management
-- [pulumi-mcp-server](https://github.com/pulumi/mcp-integration) 🏎️ ☁️ - Pulumi infrastructure as code
+- [click-to-mcp](https://github.com/Coding-Dev-Tools/click-to-mcp) 🐍 🏠 - Auto-wrap any Click/typer CLI as an MCP server — zero server code required
+- [pulumi-mcp-server]
 - [terragrunt-mcp-server](https://github.com/gruntwork-io/mcp-plugin) 🏎️ 🏠 - Terragrunt wrapper for Terraform
 
 
