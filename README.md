@@ -80,6 +80,7 @@ Other useful DevOps MCP servers.
 - [ansible-mcp-server](https://github.com/ansible-community/mcp-plugin) 🐍 🏠 - Ansible configuration management
 - [pulumi-mcp-server](https://github.com/pulumi/mcp-integration) 🏎️ ☁️ - Pulumi infrastructure as code
 - [terragrunt-mcp-server](https://github.com/gruntwork-io/mcp-plugin) 🏎️ 🏠 - Terragrunt wrapper for Terraform
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 
 # Acknowledgement
