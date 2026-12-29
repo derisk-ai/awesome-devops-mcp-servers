@@ -64,6 +64,7 @@ Observability and monitoring MCP servers.
 - [prometheus-mcp-server](https://github.com/prometheus-community/mcp-server) 🏎️ 🏠 - Prometheus monitoring system
 - [grafana-mcp-server](https://github.com/grafana/mcp-plugin) 📇 ☁️ - Grafana metrics visualization
 - [datadog-mcp-server](https://github.com/DataDog/mcp-integration) 🐍 ☁️ - Datadog monitoring integration
+- [NeoMundi Measurement](https://github.com/neomundi-io/neomundi-measurement-mcp) 🎖️ ☁️ - Inspect measurement signals and missing values for an AI execution.
 
 ## Security
 
